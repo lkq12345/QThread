@@ -1,0 +1,37 @@
+# ── 编译输出 ──
+bin/
+temp/
+
+# ── Qt 生成的临时文件 ──
+*.pro.user
+*.pro.user.*
+.qmake.stash
+src/.qmake.stash
+test/.qmake.stash
+ui_mainwindow.h
+moc_predefs.h
+moc_*.cpp
+*.o
+*.obj
+
+# ── 构建中间文件 ──
+Makefile
+Makefile.Debug
+Makefile.Release
+*.plist
+*.rcc
+resource.o
+
+# ── 可执行文件 ──
+*.exe
+*.app
+*.dmg
+
+# ── IDE/编辑器 ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
